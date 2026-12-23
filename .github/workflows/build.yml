@@ -1,0 +1,97 @@
+name: Build Progression
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-and-build:
+    runs-on: windows-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      # Fails fast, before the tModLoader download.
+      - name: Validate localization parity and EXP terminology
+        run: python scripts/check_localization.py
+
+      - name: Setup .NET 8 SDK
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+
+      - name: Download tModLoader stable release
+        shell: pwsh
+        env:
+          # Empty means "latest stable release". Pin the tag printed by the first green run.
+          TML_TAG: ''
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $api = "https://api.github.com/repos/tModLoader/tModLoader/releases"
+          $uri = if ($env:TML_TAG) { "$api/tags/$env:TML_TAG" } else { "$api/latest" }
+          $release = Invoke-RestMethod -Uri $uri -Headers @{ Authorization = "Bearer $env:GH_TOKEN" }
+          Write-Host "Using tModLoader release: $($release.tag_name)"
+          $asset = $release.assets | Where-Object { $_.name -eq "tModLoader.zip" } | Select-Object -First 1
+          if (-not $asset) { throw "tModLoader.zip asset not found in $($release.tag_name)" }
+          # Kept outside the workspace so the archive is never staged or packed into the mod.
+          $zip = Join-Path $env:RUNNER_TEMP "tModLoader.zip"
+          Invoke-WebRequest -Uri $asset.browser_download_url -OutFile $zip
+          Expand-Archive -Path $zip -DestinationPath "./tModLoader" -Force
+
+      # tModLoader takes the mod name from the folder name.
+      - name: Stage into ModSources/Progression
+        shell: pwsh
+        run: |
+          $stage = Join-Path $PWD "tModLoader/ModSources/Progression"
+          New-Item -ItemType Directory -Path $stage -Force | Out-Null
+          robocopy $PWD $stage /E /XD ".git" "tModLoader" "dist" /NFL /NDL /NJH /NJS
+          if ($LASTEXITCODE -ge 8) { throw "robocopy failed with exit code $LASTEXITCODE" }
+          # robocopy exit codes 1-7 mean success; do not let them fail the step.
+          exit 0
+
+      - name: Build Progression.tmod
+        shell: pwsh
+        working-directory: tModLoader
+        run: |
+          $stage = Join-Path $PWD "ModSources/Progression"
+          dotnet ./tModLoader.dll -server -build "$stage"
+          if ($LASTEXITCODE -ne 0) { throw "tModLoader -build failed with exit code $LASTEXITCODE" }
+
+      - name: Collect Progression.tmod
+        shell: pwsh
+        run: |
+          $saveDir = "$env:USERPROFILE/Documents/My Games/Terraria"
+          $candidates = @(
+            "$PWD/tModLoader/ModSources/Progression/Progression.tmod",
+            "$PWD/tModLoader/Mods/Progression.tmod",
+            "$saveDir/tModLoader/Mods/Progression.tmod"
+          )
+          $built = $candidates | Where-Object { Test-Path $_ } | Select-Object -First 1
+          if (-not $built) {
+            $built = Get-ChildItem -Path $PWD, $saveDir -Filter "Progression.tmod" -Recurse -ErrorAction SilentlyContinue |
+              Select-Object -First 1 -ExpandProperty FullName
+          }
+          if (-not $built) { throw "Progression.tmod was not found after build." }
+          New-Item -ItemType Directory -Path "dist" -Force | Out-Null
+          Copy-Item -Path $built -Destination "dist/Progression.tmod" -Force
+          Write-Host "Packaged artifact: $built"
+
+      - name: Upload Progression.tmod artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Progression-tmod
+          path: dist/Progression.tmod
+          if-no-files-found: error
