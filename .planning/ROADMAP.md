@@ -31,8 +31,13 @@
   5. Fresh `Localization/en-US_Mods.Progression.hjson` and `Localization/pt-BR_Mods.Progression.hjson` contain matching keys using `EXP` terminology, `description.txt`/`description_workshop.txt`/`README.md` are updated concisely, and `/prog` ships `help`, `status` (including Terraria Overhaul detection), and `preset` with proper `DebugMode`/host gating.
 **Plans**: 3 plans
 Plans:
+**Wave 1**
 - [ ] 01-01-PLAN.md — Walking Skeleton: legacy retirement, `Progression.cs`/`Progression.csproj`/`build.txt`, `scripts/check_localization.py`, and `.github/workflows/build.yml`
+
+**Wave 2** *(blocked on Wave 1 completion)*
 - [ ] 01-02-PLAN.md — Consolidated `ServerConfig` (with `DifficultyPreset` auto-`Custom` & host-only `AcceptClientChanges`) and `ClientConfig` (with optional **Terraria Overhaul** toggles)
+
+**Wave 3** *(blocked on Wave 2 completion)*
 - [ ] 01-03-PLAN.md — Unified `/prog` command hub (`help`, `status`, `preset`), fresh bilingual `en-US`/`pt-BR` HJSON localization (`EXP`), and concise updated docs
 **UI hint**: no
 

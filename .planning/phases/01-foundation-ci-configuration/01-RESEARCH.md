@@ -660,14 +660,14 @@ Because Phase 1 retires legacy `SignatureEquipmentDeluxe` files and rewrites con
 - **What goes wrong:** Compile errors from conflicting namespaces/types if any legacy `.cs` file remains anywhere in the repo.
 - **How to avoid:** Delete all 55 files in `Common/` (and `tmodproject.json`, `SignatureEquipmentDeluxe.csproj`) in the very first commit/task of Phase 1.
 
-## Open Questions
+## Open Questions (RESOLVED)
 
-1. **Exact tModLoader 1.4.4 release tag pin in `.github/workflows/build.yml`**
+1. **Exact tModLoader 1.4.4 release tag pin in `.github/workflows/build.yml` — RESOLVED (deferred to first green CI run in `01-01-PLAN.md`)**
    - What we know: Latest stable release API returns the current `1.4.4` release containing `tModLoader.zip`.
    - What's unclear: No direct curl/API call to GitHub releases was made in this offline-like research step.
    - Recommendation: Use `releases/latest` by default with an empty `TML_TAG` env var, print `$($release.tag_name)` in CI logs, and pin `TML_TAG` right after the first green CI run.
 
-2. **`ConfigManager.Save(server)` multiplayer broadcast behavior in tML 1.4.4**
+2. **`ConfigManager.Save(server)` multiplayer broadcast behavior in tML 1.4.4 — RESOLVED (deferred to first MP playtest in `01-03-PLAN.md`)**
    - What we know: `ConfigManager.Save(config)` writes the JSON file to disk; in MP host/server, programmatic mutation of `ModConfig` may or may not auto-broadcast to clients depending on how `ServerSide` sync triggers.
    - Recommendation: Update the live `ServerConfig` instance + call `ConfigManager.Save(server)` + trigger tModLoader's built-in config broadcast check (verify on first MP test; if needed, add a small note in `/prog preset` reply or verify in Phase 2 when netcode router arrives).
 
