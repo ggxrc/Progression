@@ -14,7 +14,7 @@ updated: 2026-12-23
 
 ### 1. CI run on GitHub Actions
 expected: green run with the Progression-tmod artifact; then pin TML_TAG (v2026.10.3.1 builds locally)
-result: [pending]
+result: [passed] run 51466779949 on 24e7952 is green with the Progression-tmod artifact; TML_TAG not pinned yet
 
 ### 2. Server config screen, en-US and pt-BR
 expected: presets apply on Save and manual edits show Custom; decide whether discarding an edit made with a preset change before the same Save is acceptable
@@ -35,9 +35,9 @@ result: [pending]
 ## Summary
 
 total: 5
-passed: 0
+passed: 1
 issues: 0
-pending: 5
+pending: 4
 skipped: 0
 blocked: 0
 
