@@ -1,2 +1,0 @@
-namespace SignatureEquipmentDeluxe.Common.UI;
-

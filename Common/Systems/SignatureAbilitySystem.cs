@@ -1,2 +1,0 @@
-namespace Progression.Common.Systems;
-

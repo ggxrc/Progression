@@ -5,12 +5,16 @@
 
 	<!-- General -->
 	<PropertyGroup>
-		
+		<AssemblyName>Progression</AssemblyName>
+		<TargetFramework>net8.0</TargetFramework>
+		<PlatformTarget>AnyCPU</PlatformTarget>
+		<LangVersion>latest</LangVersion>
 	</PropertyGroup>
 
 	<!-- References -->
 	<ItemGroup>
-		
+		<!-- Analyzer only. Terraria Overhaul is detected at runtime and is deliberately not referenced. -->
+		<PackageReference Include="tModLoader.CodeAssist" Version="0.1.5" />
 	</ItemGroup>
 
 </Project>
