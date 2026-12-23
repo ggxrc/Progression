@@ -9,7 +9,7 @@ phase: 01-foundation-ci-configuration
 | WR-03 | open |
 | WR-04 | open |
 | WR-05 | open |
-| WR-06 | open |
+| WR-06 | partially fixed: TML_TAG pinned, no checksum |
 | WR-07 | open |
 | IN-01 | open |
 | IN-02 | open |

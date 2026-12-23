@@ -36,8 +36,8 @@ jobs:
       - name: Download tModLoader stable release
         shell: pwsh
         env:
-          # Empty means "latest stable release". Pin the tag printed by the first green run.
-          TML_TAG: ''
+          # Pinned after the first green run. Empty means "latest stable release".
+          TML_TAG: 'v2026.10.3.1'
           GH_TOKEN: ${{ github.token }}
         run: |
           $api = "https://api.github.com/repos/tModLoader/tModLoader/releases"
