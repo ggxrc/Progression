@@ -132,8 +132,8 @@ public class ServerConfig : ModConfig
 
 	// Baseline: the preset and governed values as last loaded or applied. Comparing against it tells a new
 	// preset selection apart from a manual edit of a governed field.
-	// Private, so neither saved nor shown in the config UI. No [JsonIgnore]: using Newtonsoft here makes
-	// tModLoader's mod compiler emit CS1701 warnings, which cannot be suppressed from source.
+	// Private, so neither saved nor shown in the config UI. They carry no Newtonsoft ignore attribute because
+	// that makes tModLoader's mod compiler emit CS1701 warnings, which a pragma does not suppress.
 	private DifficultyPreset _lastPreset;
 	private bool _applyingPreset;
 	private string _lastGovernedSnapshot;
