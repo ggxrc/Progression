@@ -168,3 +168,9 @@ Do not make direct repo edits outside a GSD workflow unless the user explicitly 
 > Profile not yet configured. Run `/gsd-profile-user` to generate your developer profile.
 > This section is managed by `generate-claude-profile` -- do not edit manually.
 <!-- GSD:profile-end -->
+
+## Project Git Rules
+
+- Direct commits on the repository's default `origin` branch (`main` / `master`) are explicitly permitted in this project without asking for permission.
+- Always verify the current branch is the default branch before committing, and never stage/commit local `ENVIRONMENT.md`.
+- Do not run `git push` unless explicitly requested.
