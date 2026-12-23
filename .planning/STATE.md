@@ -1,8 +1,15 @@
 ---
-gsd_state_version: '1.0'  # placeholder; syncStateFrontmatter overwrites on first state.* call
+gsd_state_version: "1.0"
+current_phase: 1
+current_phase_name: Foundation, CI & Configuration
 status: planning
+stopped_at: Phase 1 context gathered
+last_updated: "2026-12-23T21:12:30.290Z"
+last_activity: 2026-12-23
+last_activity_desc: V1/V2 roadmap realigned (5-phase V1 rewrite, EXP terminology, Terraria Overhaul optional) and Phase 1 context captured
+state_head: d5e9cc6d2754a3b181ef29100d297d6df0dedb8d
 progress:
-  total_phases: 6
+  total_phases: 5
   completed_phases: 0
   total_plans: 0
   completed_plans: 0
@@ -15,15 +22,15 @@ progress:
 
 See: .planning/PROJECT.md (updated 2026-12-23)
 
-**Core value:** Treat XP as a kinetic, manipulable energetic element that empowers equipment through rewarding growth, high-risk overcharge, and unmistakable sensory juice — playable cleanly from early game to Moon Lord in both Singleplayer and Multiplayer.
+**Core value:** Treat EXP as a kinetic, manipulable energetic element that empowers equipment through rewarding growth, clean world scaling, and unmistakable sensory juice — playable cleanly from early game to Moon Lord in both Singleplayer and Multiplayer.
 **Current focus:** Phase 1: Foundation, CI & Configuration
 
 ## Current Position
 
-Phase: 1 of 6 (Foundation, CI & Configuration)
+Phase: 1 of 5 (Foundation, CI & Configuration)
 Plan: 0 of TBD in current phase
-Status: Ready to plan
-Last activity: 2026-12-23 — Initial v1 roadmap created (6 phases, 27/27 v1 requirements mapped)
+Status: Context gathered — ready to plan
+Last activity: 2026-12-23 — V1/V2 roadmap realigned (5-phase V1 rewrite, EXP terminology, Terraria Overhaul optional) and Phase 1 context captured
 
 Progress: [░░░░░░░░░░] 0%
 
@@ -53,11 +60,13 @@ Progress: [░░░░░░░░░░] 0%
 Decisions are logged in PROJECT.md Key Decisions table.
 Recent decisions affecting current work:
 
-- Clean greenfield rewrite replacing legacy `SignatureEquipmentDeluxe` (`Common/`, duplicate `.csproj`, `.disabled` files retired in Phase 1).
+- V1 = clean 5-phase rewrite of existing legacy `Common/` systems (includes World Progression & Leveled Enemies); V2 = brand-new content (Overcharge/Instability, Radioactive Energy Zones, Active EXP Manipulation + `EnergyManagementUI`, Prestige, World Anomalies, Analytics, Curated Modpack Presets).
+- Standardize terminology on **`EXP`** (never `XP`) across code, `TagCompound` schemas, tooltips, configs, HUDs, commands, localization (`en-US`/`pt-BR`), and docs; V1 schema prepared for EXP-as-Energy so V2 extends without save breaks.
+- Treat **Terraria Overhaul** as an optional companion mod (`sortAfter = TerrariaOverhaul` + runtime `ModLoader.TryGetMod("TerrariaOverhaul", out _)` + `ClientConfig` toggles; no compile-time DLL dependency).
+- Clean greenfield rewrite retiring legacy `Common/`, `SignatureEquipmentDeluxe.csproj`, `tmodproject.json`, `.disabled` files, `.github/*-instructions.md`, and `docs/` in Phase 1 (Git history preserves legacy math formulas).
 - Singleplayer + synchronized Multiplayer server-authoritative architecture from foundation (`!Main.dedServ` guards, batched `ModPacket` deltas).
-- Unify high-risk modifiers under XP-energy Overcharge & Instability (no separate Rune items/sockets).
+- Phase 1 configs consolidated into `ServerConfig` (with `DifficultyPreset`: `Balanced`/`Casual`/`Hardcore`/`Custom`, auto-`Custom` on manual edit, host/server-only `AcceptClientChanges`) + `ClientConfig`; unified `/prog` command hub (`help`, `status`, `preset` + router for Phases 2–4); `build.txt` at `version = 0.2.0`; fresh `en-US`/`pt-BR` HJSON with CI parity check.
 - Additive PNG textures for v1 visual juice (no custom HLSL `.fx` / MGCB shaders).
-- Active energy manipulation UI (`MAN-01`/`MAN-02`), prestige (`PRG-01`), world-progression enemy scaling (`WLD-01`/`WLD-02`), analytics (`ANL-01`), and curated modpack presets (`CMP-01`) deferred to v2.
 
 ### Pending Todos
 
@@ -78,6 +87,6 @@ Items acknowledged and deferred at milestone close, most recent first:
 
 ## Session Continuity
 
-Last session: 2026-12-23 20:36
-Stopped at: Initial v1 roadmap created (ROADMAP.md, STATE.md, REQUIREMENTS.md traceability updated)
-Resume file: None
+Last session: 2026-12-23T21:12:30.112Z
+Stopped at: Phase 1 context gathered
+Resume file: .planning/phases/01-foundation-ci-configuration/01-CONTEXT.md
