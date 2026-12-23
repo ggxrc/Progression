@@ -91,39 +91,39 @@ Which phases cover which v1 requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| FND-01 | Pending | Pending |
-| FND-02 | Pending | Pending |
-| FND-03 | Pending | Pending |
-| FND-04 | Pending | Pending |
-| FND-05 | Pending | Pending |
-| FND-06 | Pending | Pending |
-| FND-07 | Pending | Pending |
-| ENG-01 | Pending | Pending |
-| ENG-02 | Pending | Pending |
-| ENG-03 | Pending | Pending |
-| ENG-04 | Pending | Pending |
-| ENG-05 | Pending | Pending |
-| ENG-06 | Pending | Pending |
-| ENG-07 | Pending | Pending |
-| OVR-01 | Pending | Pending |
-| OVR-02 | Pending | Pending |
-| OVR-03 | Pending | Pending |
-| RAD-01 | Pending | Pending |
-| RAD-02 | Pending | Pending |
-| RAD-03 | Pending | Pending |
-| RAD-04 | Pending | Pending |
-| EVT-01 | Pending | Pending |
-| EVT-02 | Pending | Pending |
-| EVT-03 | Pending | Pending |
-| JUC-01 | Pending | Pending |
-| JUC-02 | Pending | Pending |
-| JUC-03 | Pending | Pending |
+| FND-01 | Phase 1 | Pending |
+| FND-02 | Phase 1 | Pending |
+| FND-03 | Phase 1 | Pending |
+| FND-04 | Phase 1 | Pending |
+| FND-05 | Phase 1 | Pending |
+| FND-06 | Phase 1 | Pending |
+| FND-07 | Phase 1 | Pending |
+| ENG-01 | Phase 2 | Pending |
+| ENG-02 | Phase 2 | Pending |
+| ENG-03 | Phase 2 | Pending |
+| ENG-04 | Phase 2 | Pending |
+| ENG-05 | Phase 2 | Pending |
+| ENG-06 | Phase 2 | Pending |
+| ENG-07 | Phase 2 | Pending |
+| OVR-01 | Phase 3 | Pending |
+| OVR-02 | Phase 3 | Pending |
+| OVR-03 | Phase 3 | Pending |
+| RAD-01 | Phase 4 | Pending |
+| RAD-02 | Phase 4 | Pending |
+| RAD-03 | Phase 4 | Pending |
+| RAD-04 | Phase 4 | Pending |
+| EVT-01 | Phase 5 | Pending |
+| EVT-02 | Phase 5 | Pending |
+| EVT-03 | Phase 5 | Pending |
+| JUC-01 | Phase 6 | Pending |
+| JUC-02 | Phase 6 | Pending |
+| JUC-03 | Phase 6 | Pending |
 
 **Coverage:**
 - v1 requirements: 27 total
-- Mapped to phases: 0
-- Unmapped: 27 ⚠️
+- Mapped to phases: 27
+- Unmapped: 0 ✓
 
 ---
 *Requirements defined: 2026-12-23*
-*Last updated: 2026-12-23 after initial definition*
+*Last updated: 2026-12-23 after roadmap creation*
