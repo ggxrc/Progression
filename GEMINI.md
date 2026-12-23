@@ -4,17 +4,19 @@
 
 **Progression**
 
-**Progression** is a clean rewrite of a Terraria / tModLoader (1.4.4 / .NET 8) progression mod that treats **XP as a tangible energetic element** players absorb through combat and actively manipulate (extract, transfer, infuse, and overcharge) to empower equipment. It pairs deep equipment customization and high-satisfaction sensory "juice" effects with volatile risk-reward mechanics — energy overcharge, death consequences, escalating radioactive energy zones, leveled enemies, dynamic events, and kill streaks — all governed by modular `ModConfig` controls for both Singleplayer and synchronized Multiplayer.
+**Progression** is a clean rewrite of a Terraria / tModLoader (1.4.4 / .NET 8) progression mod that treats **EXP as a tangible energetic element** players absorb through combat and (in v2) actively manipulate (extract, transfer, infuse, and overcharge) to empower equipment. **V1** cleanly rewrites all existing `Common/` systems (foundation/CI/configs, EXP-as-Energy equipment progression, world progression & leveled enemies, dynamic events/kill streaks/anti-farm, and visual effects/sensory juice with optional **Terraria Overhaul** synergy). **V2** introduces brand-new mechanics — overcharge/instability, death consequences, radioactive energy zones, active EXP manipulation UI, prestige, world anomalies, analytics, and curated modpack presets — all governed by modular `ModConfig` controls for both Singleplayer and synchronized Multiplayer.
 
-**Core Value:** Treat XP as a kinetic, manipulable energetic element that empowers equipment through rewarding growth, high-risk overcharge, and unmistakable sensory juice — playable cleanly from early game to Moon Lord in both Singleplayer and Multiplayer.
+**Core Value:** Treat EXP as a kinetic, manipulable energetic element that empowers equipment through rewarding growth, clean world scaling, and unmistakable sensory juice — playable cleanly from early game to Moon Lord in both Singleplayer and Multiplayer.
 
 ### Constraints
 
 - **Tech Stack:** Terraria 1.4.4.x / tModLoader (.NET 8.0 / C#) — follow canonical tModLoader hooks (`Mod`, `GlobalItem`, `GlobalProjectile`, `GlobalNPC`, `ModPlayer`, `ModSystem`, `ModConfig`, `ModPacket`)
+- **Terminology:** Always use **`EXP`** (never `XP`) across code, schemas, tooltips, configs, HUDs, commands, localization, and docs
+- **Optional Companion Mod:** **Terraria Overhaul** is an optional companion (`sortAfter = TerrariaOverhaul` + runtime `ModLoader.TryGetMod`), never a compile-time DLL dependency
 - **Multiplayer:** Client/server authority and packet synchronization must be built into every system from the start, with dedicated-server safety (`!Main.dedServ` guards for visuals/audio/UI)
 - **Cross-Mod Compatibility:** Avoid destructive overrides of vanilla/modded items; respect `GlobalItem` instancing/cloning, item stacking safety, and expose blacklists/overrides for mods like Calamity and Thorium
 - **Build & Verification:** No local `.NET` build available in this environment — rely on GitHub Actions CI or remote build; keep phases cleanly structured and free of speculative bloat (Ponytail + GSD)
-- **Theme Cohesion:** All high-risk modifiers and hazards stem from XP-as-energy (overcharge/instability/radiation), not a separate Rune item system
+- **Theme Cohesion:** All high-risk modifiers and hazards (in v2) stem from EXP-as-energy (overcharge/instability/radiation), not a separate Rune item system
 
 <!-- GSD:project-end -->
 
