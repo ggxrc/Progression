@@ -29,7 +29,7 @@
   3. Hosts/players can open `ServerConfig` (single consolidated server tab organized by `[Header]` sections for all V1 systems, zero dead V2 fields) to tune settings and apply `Casual`, `Balanced`, or `Hardcore` presets in one click (automatically switching to `Custom` on manual edit). Non-host MP clients are blocked by `AcceptClientChanges` with a localized refusal message.
   4. Each player can open `ClientConfig` to independently toggle and tune juice effects, **Terraria Overhaul** coexistence options, HUD/tooltip verbosity, and performance caps.
   5. Fresh `Localization/en-US_Mods.Progression.hjson` and `Localization/pt-BR_Mods.Progression.hjson` contain matching keys using `EXP` terminology, `description.txt`/`description_workshop.txt`/`README.md` are updated concisely, and `/prog` ships `help`, `status` (including Terraria Overhaul detection), and `preset` with proper `DebugMode`/host gating.
-**Plans**: 2/3 plans executed
+**Plans**: 3/3 plans executed
 Plans:
 **Wave 1**
 - [x] 01-01-PLAN.md — Walking Skeleton: legacy retirement, `Progression.cs`/`Progression.csproj`/`build.txt`, `scripts/check_localization.py`, and `.github/workflows/build.yml`
@@ -38,7 +38,7 @@ Plans:
 - [x] 01-02-PLAN.md — Consolidated `ServerConfig` (with `DifficultyPreset` auto-`Custom` & host-only `AcceptClientChanges`) and `ClientConfig` (with optional **Terraria Overhaul** toggles)
 
 **Wave 3** *(blocked on Wave 2 completion)*
-- [ ] 01-03-PLAN.md — Unified `/prog` command hub (`help`, `status`, `preset`), fresh bilingual `en-US`/`pt-BR` HJSON localization (`EXP`), and concise updated docs
+- [x] 01-03-PLAN.md — Unified `/prog` command hub (`help`, `status`, `preset`), fresh bilingual `en-US`/`pt-BR` HJSON localization (`EXP`), and concise updated docs
 **UI hint**: no
 
 ### Phase 2: Core EXP-as-Energy & Equipment Progression
@@ -98,7 +98,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation, CI & Configuration | 2/3 | In Progress | - |
+| 1. Foundation, CI & Configuration | 3/3 | In Progress | - |
 | 2. Core EXP-as-Energy & Equipment Progression | 0/TBD | Not started | - |
 | 3. World Progression & Leveled Enemies | 0/TBD | Not started | - |
 | 4. Dynamic Events, Kill Streaks & Anti-Farm | 0/TBD | Not started | - |
