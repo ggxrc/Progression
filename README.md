@@ -1,68 +1,67 @@
 # Progression
 
 [![tModLoader](https://img.shields.io/badge/tModLoader-1.4.4%20(.NET%208)-green.svg)](https://github.com/tModLoader/tModLoader)
-[![Version](https://img.shields.io/badge/version-0.1.2-blue.svg)](https://github.com/ggxrc/Progression)
-[![Status](https://img.shields.io/badge/status-rewrite%20em%20andamento-yellow.svg)](.planning/PROJECT.md)
+[![Versão](https://img.shields.io/badge/version-0.2.0-blue.svg)](build.txt)
+[![Status](https://img.shields.io/badge/status-em%20desenvolvimento-yellow.svg)](.planning/ROADMAP.md)
 
-**Progression** é uma reescrita limpa do mod de progressão para **Terraria / tModLoader (1.4.4 / .NET 8)** que trata **EXP como um elemento energético tangível**. Equipamentos absorvem EXP através do combate e evoluem de forma equilibrada em **Singleplayer** e **Multiplayer**, com feedback visual e sonoro projetado para complementar opcionalmente o **Terraria Overhaul**.
+**Progression** é uma reescrita limpa de um mod de progressão para **Terraria / tModLoader (1.4.4 / .NET 8)** que trata **EXP como um elemento energético**: os equipamentos o absorvem em combate e evoluem, em **Singleplayer** e **Multiplayer**.
 
-> **Nota:** Este repositório está em reescrita limpa do antigo `SignatureEquipmentDeluxe`. O sistema antigo de Runas foi removido em favor de uma temática coesa de **EXP como energia** (com Overcharge, Instabilidade e Zonas Radioativas planejados para a V2).
+> **Estado atual (0.2.0):** só a fundação está pronta (configurações, predefinições, `/prog` e localização). Ainda não há ganho de EXP nem níveis.
 
----
+## Já disponível
 
-## Visão Geral
+- **Configurações:** `ServerConfig`, com as predefinições `Casual`, `Balanced`, `Hardcore` e `Custom` (editar um valor da predefinição muda para `Custom`), e `ClientConfig` (HUD, efeitos, desempenho e Terraria Overhaul).
+- **Localização:** `en-US` e `pt-BR`.
+- **Comando `/prog`:**
 
-- **EXP como Energia:** armas, armaduras, acessórios e projéteis absorvem EXP naturalmente pelo uso, com tiers de escalonamento, hard caps, overrides e blacklists para compatibilidade com mods como Calamity e Thorium.
-- **Progressão de Mundo e Inimigos Nivelados:** acompanhamento de nível de mundo por chefes e marcos, com inimigos escalados e notificações de progressão.
-- **Eventos Dinâmicos, Kill Streaks e Anti-Farm:** multiplicadores empilháveis em bosses, invasões e eventos, bônus de sequência de abates (`KillStreakHUD`) e penalidades configuráveis contra farm.
-- **Efeitos Visuais e Áudio:** auras, trilhas de projéteis, brilho no inventário, animações de level-up e suporte opcional ao **Terraria Overhaul** (`sortAfter` + detecção em runtime, sem dependência de compilação).
-- **Configuração Modular:** `ServerConfig` (presets `Casual`, `Balanced`, `Hardcore` e `Custom`) e `ClientConfig` (controles visuais, performance e Overhaul).
-- **Multiplayer e Localização:** autoridade cliente/servidor com sincronização via pacotes, proteção para servidor dedicado (`!Main.dedServ`), hub de comandos `/prog` e traduções em `en-US` e `pt-BR`.
+| Comando | O que faz | Quem pode |
+|---|---|---|
+| `/prog help` | Lista os subcomandos | Todos |
+| `/prog status` | Versão, predefinição, modo e detecção do Terraria Overhaul | Todos |
+| `/prog preset <casual\|balanced\|hardcore>` | Aplica e salva uma predefinição | Com `DebugMode` ligado: singleplayer, anfitrião ou console do servidor |
 
----
+No console do servidor dedicado, digite sem a barra (`prog status`). No multiplayer, as respostas saem no idioma do servidor.
 
-## Escopo: V1 vs V2
+## Escopo da V1
 
-### V1 (Reescrita Limpa)
-1. Fundação limpa em tModLoader 1.4.4 (.NET 8), CI via GitHub Actions e configurações modulares (`ServerConfig` / `ClientConfig`).
-2. Progressão de equipamentos baseada em EXP-como-energia (schema preparado para a V2).
-3. Progressão de mundo e inimigos nivelados.
-4. Eventos dinâmicos, kill streaks (`KillStreakHUD`) e sistema anti-farm.
-5. Pacote de efeitos visuais, feedback sensorial e sinergia opcional com **Terraria Overhaul**.
+1. Fundação e configurações.
+2. Progressão de equipamentos baseada em EXP como energia.
+3. Progressão de mundo e inimigos com nível.
+4. Eventos, sequências de abates (kill streaks) e anti-farm.
+5. Efeitos visuais e sensoriais.
 
-### V2 (Novas Mecânicas Planejadas)
-- **Overcharge & Instabilidade:** risco/recompensa com consequências na morte.
-- **Zonas Radioativas de Energia:** geradas por mortes em estado de overcharge, com tiers crescentes de perigo e explosão final.
-- **Manipulação Ativa de EXP:** extrair, transferir e infundir energia entre equipamentos (`EnergyManagementUI`).
-- **Prestígio / Ascensão**, anomalias de mundo, painel de analytics e perfis prontos para modpacks (Calamity / Thorium).
+Novas mecânicas (overcharge, zonas radioativas, manipulação ativa de EXP, entre outras) ficam para a V2.
 
----
+## Mod complementar opcional
 
-## Requisitos e Build
+O **Terraria Overhaul** combina com o Progression para um combate com mais impacto visual e sonoro. Ele é opcional: o mod o detecta em tempo de execução e não há dependência de compilação.
 
-- **Terraria:** 1.4.4.x
-- **tModLoader:** 1.4.4 (runtime **.NET 8.0**)
-- **Build:** `Progression.csproj` usa `<Import Project="..\tModLoader.targets" />` e é compilado via tModLoader ou **GitHub Actions CI**.
+## Build
+
+Requer tModLoader 1.4.4 e o SDK do .NET 8. A pasta do mod precisa se chamar `Progression`, dentro de `ModSources`:
 
 ```bash
-git clone https://github.com/ggxrc/Progression.git
-cd Progression
-dotnet build
+git clone https://github.com/ggxrc/Progression.git Progression
 ```
 
-*(Ou abra no tModLoader em **Workshop → Develop Mods → Progression → Build**.)*
+Depois, no tModLoader, abra **Workshop → Develop Mods** e compile o Progression.
 
----
+**CI:** o workflow [`.github/workflows/build.yml`](.github/workflows/build.yml) (GitHub Actions, `windows-latest`, .NET 8.0) valida a localização, compila o `.tmod` e o publica como artefato.
 
-## Estrutura do Projeto
+**Localização:** antes de enviar mudanças em `Localization/`, verifique a paridade entre os idiomas:
 
-- `Progression.csproj` / `Progression.sln` / `build.txt` — metadados e projeto principal do mod.
-- `Localization/` — arquivos HJSON (`en-US` e `pt-BR`).
-- `.planning/` — roadmap, decisões e documentação da reescrita.
-- `Common/` e `docs/` — arquivos legados em processo de substituição durante a Fase 1.
+```bash
+python3 scripts/check_localization.py
+```
 
----
+## Estrutura
+
+- `Progression.cs` — classe do mod e detecção do Terraria Overhaul.
+- `Common/Configs/`, `Common/Commands/` — configurações e o comando `/prog`.
+- `Localization/` — textos em `en-US` e `pt-BR`.
+- `scripts/` — validação de localização.
+- `.planning/` — roadmap e decisões da reescrita.
 
 ## Autor
 
-Desenvolvido por **ggxrc**.
+Desenvolvido por **ggxrc**. Inspirado neste [mod da Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2829442749).

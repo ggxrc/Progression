@@ -1,2065 +1,314 @@
-Items: {
-}
-
-Projectiles: {
-}
-
 Configs: {
-	AdvancedConfig: {
-		DisplayName: Advanced Config
+	ServerConfig: {
+		DisplayName: Server Settings
 
-		GlobalItemBlacklist: {
-			Label: Global Item Blacklist
-			Tooltip: ""
+		Headers: {
+			Presets: Presets
+			ExpProgression: EXP and Progression
+			EquipmentScaling: Equipment Scaling
+			WorldEnemies: World and Leveled Enemies
+			EventsStreaksAntiFarm: Events, Kill Streaks and Anti-Farm
+			Compatibility: Compatibility and Blacklists
+			Debug: Debug
 		}
 
-		NPCBlacklist: {
-			Label: N P C Blacklist
-			Tooltip: ""
-		}
-
-		SpecialProjectileMapping: {
-			Label: Special Projectile Mapping
-			Tooltip: ""
-		}
-
-		IndividualMaxLevel: {
-			Label: Individual Max Level
-			Tooltip: ""
-		}
-
-		EnableMultiplayerSync: {
-			Label: Enable Multiplayer Sync
-			Tooltip: ""
-		}
-
-		EnableProjectileStatCaching: {
-			Label: Enable Projectile Stat Caching
-			Tooltip: ""
-		}
-
-		DebugMode: {
-			Label: Debug Mode
-			Tooltip: ""
-		}
-	}
-
-	ItemProjectileReference: {
-		Tooltip: ""
-
-		item: {
-			Label: item
-			Tooltip: ""
-		}
-
-		projectile: {
-			Label: projectile
-			Tooltip: ""
-		}
-	}
-
-	ClientConfig: {
-		TooltipDisplayHeader: Show Item Level
-		OutlineHeader: Enable Outline
-		OutlineColorsHeader: Outline Color_ Level1_25
-		TooltipCustomHeader: Show Tooltip Separator
-		NotificationsHeader: Show Level Up Notification
-		PerformanceHeader: Enable Particle Effects
-		AuraEffectsHeader: Enable Aura Effects
-		AdvancedHeader: Show Debug Info
-		DisplayName: Client Config
-
-		ShowItemLevel: {
-			Label: Show Item Level
-			Tooltip: ""
-		}
-
-		ShowItemExperience: {
-			Label: Show Item Experience
-			Tooltip: ""
-		}
-
-		ShowItemStats: {
-			Label: Show Item Stats
-			Tooltip: ""
-		}
-
-		ShowDetailedStats: {
-			Label: Show Detailed Stats
-			Tooltip: ""
-		}
-
-		ShowStatChanges: {
-			Label: Show Stat Changes
-			Tooltip: ""
-		}
-
-		ShowCappedStats: {
-			Label: Show Capped Stats
-			Tooltip: ""
-		}
-
-		EnableOutline: {
-			Label: Enable Outline
-			Tooltip: ""
-		}
-
-		OutlineMode: {
-			Label: Outline Mode
-			Tooltip: ""
-		}
-
-		OutlineThickness: {
-			Label: Outline Thickness
-			Tooltip: ""
-		}
-
-		OutlineOpacity: {
-			Label: Outline Opacity
-			Tooltip: ""
-		}
-
-		OutlineColor_Level1_25: {
-			Label: Outline Color_ Level1_25
-			Tooltip: ""
-		}
-
-		OutlineColor_Level26_50: {
-			Label: Outline Color_ Level26_50
-			Tooltip: ""
-		}
-
-		OutlineColor_Level51_75: {
-			Label: Outline Color_ Level51_75
-			Tooltip: ""
-		}
-
-		OutlineColor_Level76_100: {
-			Label: Outline Color_ Level76_100
-			Tooltip: ""
-		}
-
-		OutlineColor_Level101Plus: {
-			Label: Outline Color_ Level101 Plus
-			Tooltip: ""
-		}
-
-		ShowTooltipSeparator: {
-			Label: Show Tooltip Separator
-			Tooltip: ""
-		}
-
-		ShowNextLevelInfo: {
-			Label: Show Next Level Info
-			Tooltip: ""
-		}
-
-		ShowProgressBar: {
-			Label: Show Progress Bar
-			Tooltip: ""
-		}
-
-		TooltipLevelColor: {
-			Label: Tooltip Level Color
-			Tooltip: ""
-		}
-
-		TooltipExpColor: {
-			Label: Tooltip Exp Color
-			Tooltip: ""
-		}
-
-		TooltipStatColor: {
-			Label: Tooltip Stat Color
-			Tooltip: ""
-		}
-
-		ShowLevelUpNotification: {
-			Label: Show Level Up Notification
-			Tooltip: ""
-		}
-
-		ShowExpGainNotification: {
-			Label: Show Exp Gain Notification
-			Tooltip: ""
-		}
-
-		NotificationDuration: {
-			Label: Notification Duration
-			Tooltip: ""
-		}
-
-		NotificationScale: {
-			Label: Notification Scale
-			Tooltip: ""
-		}
-
-		EnableParticleEffects: {
-			Label: Enable Particle Effects
-			Tooltip: ""
-		}
-
-		EnableGlowEffects: {
-			Label: Enable Glow Effects
-			Tooltip: ""
-		}
-
-		MaxParticlesPerSecond: {
-			Label: Max Particles Per Second
-			Tooltip: ""
-		}
-
-		ReducedAnimations: {
-			Label: Reduced Animations
-			Tooltip: ""
-		}
-
-		EnableAuraEffects: {
-			Label: Enable Aura Effects
-			Tooltip: ""
-		}
-
-		AuraStyle: {
-			Label: Aura Style
-			Tooltip: ""
-		}
-
-		AuraIntensityMultiplier: {
-			Label: Aura Intensity Multiplier
-			Tooltip: ""
-		}
-
-		AuraLevel_Weak: {
-			Label: Aura Level_ Weak
-			Tooltip: ""
-		}
-
-		AuraLevel_Medium: {
-			Label: Aura Level_ Medium
-			Tooltip: ""
-		}
-
-		AuraLevel_Strong: {
-			Label: Aura Level_ Strong
-			Tooltip: ""
-		}
-
-		AuraLevel_Intense: {
-			Label: Aura Level_ Intense
-			Tooltip: ""
-		}
-
-		EnableProjectileHitEffects: {
-			Label: Enable Projectile Hit Effects
-			Tooltip: ""
-		}
-
-		HitEffectsMinLevel: {
-			Label: Hit Effects Min Level
-			Tooltip: ""
-		}
-
-		HitEffectsIntensity: {
-			Label: Hit Effects Intensity
-			Tooltip: ""
-		}
-
-		ComboVisualInterval: {
-			Label: Combo Visual Interval
-			Tooltip: ""
-		}
-
-		EnableComboSounds: {
-			Label: Enable Combo Sounds
-			Tooltip: ""
-		}
-
-		EnableComboParticles: {
-			Label: Enable Combo Particles
-			Tooltip: ""
-		}
-
-		KillStreakVisualInterval: {
-			Label: Kill Streak Visual Interval
-			Tooltip: ""
-		}
-
-		ShowStreakEndNotification: {
-			Label: Show Streak End Notification
-			Tooltip: ""
-		}
-
-		EnableKillStreakSounds: {
-			Label: Enable Kill Streak Sounds
-			Tooltip: ""
-		}
-
-		EnableKillStreakParticles: {
-			Label: Enable Kill Streak Particles
-			Tooltip: ""
-		}
-
-		ShowKillStreakHUD: {
-			Label: Show Kill Streak H U D
-			Tooltip: ""
-		}
-
-		ShowKillStreakTimer: {
-			Label: Show Kill Streak Timer
-			Tooltip: ""
-		}
-
-		KillStreakHUDOffset: {
-			Label: Kill Streak H U D Offset
-			Tooltip: ""
-		}
-
-		EnableInventoryGlow: {
-			Label: Enable Inventory Glow
-			Tooltip: ""
-		}
-
-		InventoryGlowMinLevel: {
-			Label: Inventory Glow Min Level
-			Tooltip: ""
-		}
-
-		ShowEventVisuals: {
-			Label: Show Event Visuals
-			Tooltip: ""
-		}
-
-		ShowEventStacking: {
-			Label: Show Event Stacking
-			Tooltip: ""
-		}
-
-		ShowMilestoneEffects: {
-			Label: Show Milestone Effects
-			Tooltip: ""
-		}
-
-		ShowDebugInfo: {
-			Label: Show Debug Info
-			Tooltip: ""
-		}
-
-		ShowStatCalculations: {
-			Label: Show Stat Calculations
-			Tooltip: ""
-		}
-
-		LogStatChanges: {
-			Label: Log Stat Changes
-			Tooltip: ""
-		}
-	}
-
-	MaxParticlesPerSecond: {
-		Label: "{$Mods.SignatureEquipmentDeluxe.Config.ClientConfig.MaxParticlesPerSecond.Label}"
-		Tooltip: "{$Mods.SignatureEquipmentDeluxe.Config.ClientConfig.MaxParticlesPerSecond.Tooltip}"
-	}
-
-	ReducedAnimations: {
-		Label: "{$Mods.SignatureEquipmentDeluxe.Config.ClientConfig.ReducedAnimations.Label}"
-		Tooltip: "{$Mods.SignatureEquipmentDeluxe.Config.ClientConfig.ReducedAnimations.Tooltip}"
-	}
-
-	EnableAuraEffects: {
-		Label: "{$Mods.SignatureEquipmentDeluxe.Config.ClientConfig.EnableAuraEffects.Label}"
-		Tooltip: "{$Mods.SignatureEquipmentDeluxe.Config.ClientConfig.EnableAuraEffects.Tooltip}"
-	}
-
-	AuraStyle: {
-		Tooltip: ""
-
-		Magic: {
-			Label: Magic
-			Tooltip: ""
-		}
-
-		Fire: {
-			Label: Fire
-			Tooltip: ""
-		}
-
-		Electric: {
-			Label: Electric
-			Tooltip: ""
-		}
-
-		Rainbow: {
-			Label: Rainbow
-			Tooltip: ""
-		}
-
-		Shadow: {
-			Label: Shadow
-			Tooltip: ""
-		}
-
-		Holy: {
-			Label: Holy
-			Tooltip: ""
-		}
-	}
-
-	AuraIntensityMultiplier: {
-		Label: "{$Mods.SignatureEquipmentDeluxe.Config.ClientConfig.AuraIntensityMultiplier.Label}"
-		Tooltip: "{$Mods.SignatureEquipmentDeluxe.Config.ClientConfig.AuraIntensityMultiplier.Tooltip}"
-	}
-
-	AuraLevel_Weak: {
-		Label: "{$Mods.SignatureEquipmentDeluxe.Config.ClientConfig.AuraLevel_Weak.Label}"
-		Tooltip: "{$Mods.SignatureEquipmentDeluxe.Config.ClientConfig.AuraLevel_Weak.Tooltip}"
-	}
-
-	AuraLevel_Medium: {
-		Label: "{$Mods.SignatureEquipmentDeluxe.Config.ClientConfig.AuraLevel_Medium.Label}"
-		Tooltip: "{$Mods.SignatureEquipmentDeluxe.Config.ClientConfig.AuraLevel_Medium.Tooltip}"
-	}
-
-	AuraLevel_Strong: {
-		Label: "{$Mods.SignatureEquipmentDeluxe.Config.ClientConfig.AuraLevel_Strong.Label}"
-		Tooltip: "{$Mods.SignatureEquipmentDeluxe.Config.ClientConfig.AuraLevel_Strong.Tooltip}"
-	}
-
-	AuraLevel_Intense: {
-		Label: "{$Mods.SignatureEquipmentDeluxe.Config.ClientConfig.AuraLevel_Intense.Label}"
-		Tooltip: "{$Mods.SignatureEquipmentDeluxe.Config.ClientConfig.AuraLevel_Intense.Tooltip}"
-	}
-
-	EnableProjectileHitEffects: {
-		Label: "{$Mods.SignatureEquipmentDeluxe.Config.ClientConfig.EnableProjectileHitEffects.Label}"
-		Tooltip: "{$Mods.SignatureEquipmentDeluxe.Config.ClientConfig.EnableProjectileHitEffects.Tooltip}"
-	}
-
-	HitEffectsMinLevel: {
-		Label: Hit Effects Min Level
-		Tooltip: ""
-	}
-
-	HitEffectsIntensity: {
-		Label: Hit Effects Intensity
-		Tooltip: ""
-	}
-
-	ComboVisualInterval: {
-		Label: Combo Visual Interval
-		Tooltip: ""
-	}
-
-	EnableComboSounds: {
-		Label: Enable Combo Sounds
-		Tooltip: ""
-	}
-
-	EnableComboParticles: {
-		Label: Enable Combo Particles
-		Tooltip: ""
-	}
-
-	KillStreakVisualInterval: {
-		Label: Kill Streak Visual Interval
-		Tooltip: ""
-	}
-
-	ShowStreakEndNotification: {
-		Label: Show Streak End Notification
-		Tooltip: ""
-	}
-
-	EnableKillStreakSounds: {
-		Label: "{$Mods.SignatureEquipmentDeluxe.Config.ClientConfig.EnableKillStreakSounds.Label}"
-		Tooltip: "{$Mods.SignatureEquipmentDeluxe.Config.ClientConfig.EnableKillStreakSounds.Tooltip}"
-	}
-
-	EnableKillStreakParticles: {
-		Label: "{$Mods.SignatureEquipmentDeluxe.Config.ClientConfig.EnableKillStreakParticles.Label}"
-		Tooltip: "{$Mods.SignatureEquipmentDeluxe.Config.ClientConfig.EnableKillStreakParticles.Tooltip}"
-	}
-
-	ShowKillStreakHUD: {
-		Label: "{$Mods.SignatureEquipmentDeluxe.Config.ClientConfig.ShowKillStreakHUD.Label}"
-		Tooltip: "{$Mods.SignatureEquipmentDeluxe.Config.ClientConfig.ShowKillStreakHUD.Tooltip}"
-	}
-
-	ShowKillStreakTimer: {
-		Label: "{$Mods.SignatureEquipmentDeluxe.Config.ClientConfig.ShowKillStreakTimer.Label}"
-		Tooltip: "{$Mods.SignatureEquipmentDeluxe.Config.ClientConfig.ShowKillStreakTimer.Tooltip}"
-	}
-
-	KillStreakHUDOffset: {
-		Label: "{$Mods.SignatureEquipmentDeluxe.Config.ClientConfig.KillStreakHUDOffset.Label}"
-		Tooltip: "{$Mods.SignatureEquipmentDeluxe.Config.ClientConfig.KillStreakHUDOffset.Tooltip}"
-	}
-
-	EnableInventoryGlow: {
-		Label: "{$Mods.SignatureEquipmentDeluxe.Config.ClientConfig.EnableInventoryGlow.Label}"
-		Tooltip: "{$Mods.SignatureEquipmentDeluxe.Config.ClientConfig.EnableInventoryGlow.Tooltip}"
-	}
-
-	InventoryGlowMinLevel: {
-		Label: "{$Mods.SignatureEquipmentDeluxe.Config.ClientConfig.InventoryGlowMinLevel.Label}"
-		Tooltip: "{$Mods.SignatureEquipmentDeluxe.Config.ClientConfig.InventoryGlowMinLevel.Tooltip}"
-	}
-
-	ShowEventVisuals: {
-		Label: "{$Mods.SignatureEquipmentDeluxe.Config.ClientConfig.ShowEventVisuals.Label}"
-		Tooltip: "{$Mods.SignatureEquipmentDeluxe.Config.ClientConfig.ShowEventVisuals.Tooltip}"
-	}
-
-	ShowEventStacking: {
-		Label: "{$Mods.SignatureEquipmentDeluxe.Config.ClientConfig.ShowEventStacking.Label}"
-		Tooltip: "{$Mods.SignatureEquipmentDeluxe.Config.ClientConfig.ShowEventStacking.Tooltip}"
-	}
-
-	ShowMilestoneEffects: {
-		Label: "{$Mods.SignatureEquipmentDeluxe.Config.ClientConfig.ShowMilestoneEffects.Label}"
-		Tooltip: "{$Mods.SignatureEquipmentDeluxe.Config.ClientConfig.ShowMilestoneEffects.Tooltip}"
-	}
-
-	ShowDebugInfo: {
-		Label: "{$Mods.SignatureEquipmentDeluxe.Config.ClientConfig.ShowDebugInfo.Label}"
-		Tooltip: "{$Mods.SignatureEquipmentDeluxe.Config.ClientConfig.ShowDebugInfo.Tooltip}"
-	}
-
-	ShowStatCalculations: {
-		Label: Show Stat Calculations
-		Tooltip: ""
-	}
-
-	LogStatChanges: {
-		Label: Log Stat Changes
-		Tooltip: ""
-	}
-
-	OutlineMode: {
-		Tooltip: ""
-
-		Scale: {
-			Label: Scale
-			Tooltip: ""
-		}
-
-		Copy: {
-			Label: Copy
-			Tooltip: ""
-		}
-	}
-
-	CombatConfig: {
-		WeaponStatsHeader: Weapon Damage
-		ProjectileStatsHeader: Weapon Projectile Size
-		ArmorStatsHeader: Armor Defense
-		ImmunityHeader: Local Immunity Mode
-	}
-
-	ItemStatInt: {
-		Tooltip: ""
-		ScalingModeLabel: Scaling Mode
-		ScalingModeTooltip: Fixed: Simple per-level bonus | Tiered: Different bonuses per level range
-		FixedSettingsHeader: 🔧 Fixed Mode Settings
-		TieredSettingsHeader: 📊 Tiered Mode Settings
-		GlobalSettingsHeader: 🌐 Global Settings
-
-		ScalingMode: {
-			Label: Scaling Mode
-			Tooltip: Choose between Fixed (simple) or Tiered (advanced) scaling mode
-		}
-
-		ScalingTiersLabel: Scaling Tiers
-		ScalingTiersTooltip: Define different scaling tiers. Each tier applies to a level range. Only used in Tiered mode.
-
-		ScalingTiers: {
-			Label: Scaling Tiers
-			Tooltip: Define different scaling tiers. Each tier applies to a level range. Only used in Tiered mode.
-		}
-
-		PerLevelLabel: Bonus Per Level
-		PerLevelTooltip: Base bonus added per level. Only used in Fixed mode.
-
-		PerLevel: {
-			Label: Bonus Per Level
-			Tooltip: Base bonus added per level. Only used in Fixed mode.
-		}
-
-		PerLevelMultLabel: Level Multiplier
-		PerLevelMultTooltip: Multiplier applied to the per-level bonus. Only used in Fixed mode.
-
-		PerLevelMult: {
-			Label: Level Multiplier
-			Tooltip: Multiplier applied to the per-level bonus. Only used in Fixed mode.
-		}
-
-		MaxLabel: Global Maximum
-		MaxTooltip: Global cap for this stat (0 = no limit). Applies to all modes.
-
-		Max: {
-			Label: Global Maximum
-			Tooltip: Global cap for this stat (0 = no limit). Applies to all modes.
-		}
-
-		HardCapLabel: Item-Specific Caps
-		HardCapTooltip: Define specific maximum values for individual items
-
-		HardCap: {
-			Label: Item-Specific Caps
-			Tooltip: Define specific maximum values for individual items
-		}
-
-		BlackListLabel: Blacklisted Items
-		BlackListTooltip: Items that will not receive this bonus
-
-		ItemBlackList: {
-			Label: Blacklisted Items
-			Tooltip: Items that will not receive this bonus
-		}
-
-		ItemHardCapLabel: Item Hard Caps
-		ItemHardCapTooltip: Specific hard caps for individual items
-		ItemBlackListLabel: Item Blacklist
-		ItemBlackListTooltip: Items that will not receive this bonus
-		ProjectileHardCapLabel: Projectile Hard Caps
-		ProjectileHardCapTooltip: Specific hard caps for individual projectiles
-		ProjectileBlackListLabel: Projectile Blacklist
-		ProjectileBlackListTooltip: Projectiles that will not receive this bonus
-
-		PercentagePerLevel: {
-			Label: Percentage Per Level
-			Tooltip: ""
-		}
-	}
-
-	ScalingMode: {
-		Tooltip: ""
-
-		Fixed: {
-			Label: Fixed
-			Tooltip: Simple fixed bonus per level
-		}
-
-		Tiered: {
-			Label: Tiered
-			Tooltip: Variable bonuses per level range
-		}
-
-		Cumulative: {
-			Label: Cumulative (Not Implemented)
-			Tooltip: Reserved for future use
-		}
-
-		CurrentTierOnly: {
-			Label: Current Tier Only (Not Implemented)
-			Tooltip: Reserved for future use
-		}
-
-		AccumulativePerTier: {
-			Label: Accumulative Per Tier (Not Implemented)
-			Tooltip: Reserved for future use
-		}
-	}
-
-	ScalingTier: {
-		Tooltip: ""
+		Errors.NotHost: Only the server host can change Progression server settings.
 
-		StartLevel: {
-			Label: Start Level
-			Tooltip: ""
+		Preset: {
+			Label: Difficulty Preset
+			Tooltip: Applies a ready-made balance profile. Editing a preset setting switches this to Custom.
 		}
-
-		PerLevel: {
-			Label: Per Level
-			Tooltip: ""
-		}
-
-		PerLevelMult: {
-			Label: Per Level Mult
-			Tooltip: ""
-		}
-
-		PercentagePerLevel: {
-			Label: Percentage Per Level
-			Tooltip: ""
-		}
-	}
-
-	StatHardCap: {
-		Tooltip: ""
-
-		Max: {
-			Label: Max
-			Tooltip: ""
-		}
-
-		Sign: {
-			Label: Sign
-			Tooltip: ""
-		}
-	}
-
-	ItemStatFloat: {
-		Tooltip: ""
-
-		ScalingMode: {
-			Label: Scaling Mode
-			Tooltip: ""
-		}
-
-		ScalingTiers: {
-			Label: Scaling Tiers
-			Tooltip: ""
-		}
-
-		PerLevel: {
-			Label: Per Level
-			Tooltip: ""
-		}
-
-		PerLevelMult: {
-			Label: Per Level Mult
-			Tooltip: ""
-		}
-
-		Max: {
-			Label: Max
-			Tooltip: ""
-		}
-
-		HardCap: {
-			Label: Hard Cap
-			Tooltip: ""
-		}
-
-		BlackList: {
-			Label: Black List
-			Tooltip: ""
-		}
-
-		PercentagePerLevel: {
-			Label: Percentage Per Level
-			Tooltip: ""
-		}
-	}
-
-	ProjectileStatFloat: {
-		Tooltip: ""
-
-		ScalingMode: {
-			Label: Scaling Mode
-			Tooltip: ""
-		}
-
-		ScalingTiers: {
-			Label: Scaling Tiers
-			Tooltip: ""
-		}
-
-		PerLevel: {
-			Label: Per Level
-			Tooltip: ""
-		}
-
-		PerLevelMult: {
-			Label: Per Level Mult
-			Tooltip: ""
-		}
-
-		Max: {
-			Label: Max
-			Tooltip: ""
-		}
-
-		ItemHardCap: {
-			Label: Item Hard Cap
-			Tooltip: ""
-		}
-
-		ProjectileHardCap: {
-			Label: Projectile Hard Cap
-			Tooltip: ""
-		}
-
-		ItemBlackList: {
-			Label: Item Black List
-			Tooltip: ""
-		}
-
-		ProjectileBlackList: {
-			Label: Projectile Black List
-			Tooltip: ""
-		}
-	}
-
-	LocalNPCImmunityMode: {
-		Tooltip: ""
-
-		Disabled: {
-			Label: Disabled
-			Tooltip: ""
-		}
-
-		UseLocal: {
-			Label: Use Local
-			Tooltip: ""
-		}
-
-		NoEffectKeepCd: {
-			Label: No Effect Keep Cd
-			Tooltip: ""
-		}
-
-		NoEffect: {
-			Label: No Effect
-			Tooltip: ""
-		}
-
-		HitOnceKeepCd: {
-			Label: Hit Once Keep Cd
-			Tooltip: ""
-		}
-
-		HitOnce: {
-			Label: Hit Once
-			Tooltip: ""
-		}
-
-		Cooldown0KeepCd: {
-			Label: Cooldown0 Keep Cd
-			Tooltip: ""
-		}
-
-		Cooldown0: {
-			Label: Cooldown0
-			Tooltip: ""
-		}
-
-		Cooldown10: {
-			Label: Cooldown10
-			Tooltip: ""
-		}
-
-		Cooldown15: {
-			Label: Cooldown15
-			Tooltip: ""
-		}
-
-		Cooldown20: {
-			Label: Cooldown20
-			Tooltip: ""
-		}
-
-		Cooldown25: {
-			Label: Cooldown25
-			Tooltip: ""
-		}
-
-		Cooldown30: {
-			Label: Cooldown30
-			Tooltip: ""
-		}
-	}
-
-	ProjectileLocalFrames: {
-		Tooltip: ""
-
-		Projectile: {
-			Label: Projectile
-			Tooltip: ""
-		}
-
-		LocalImmunityFrames: {
-			Label: Local Immunity Frames
-			Tooltip: ""
-		}
-	}
-
-	EventsConfig: {
-		AntiFarmHeader: Enable Boss Penalty
-		BossPreHardmodeHeader: Boss Events Pre Hardmode
-		BossHardmodeHeader: Boss Events Hardmode
-		MoonEventsHeader: Moon Events
-
-		MoonEvents: {
-			Label: Moon Events
-			Tooltip: ""
-		}
-
-		InvasionEventsHeader: Invasion Events
-
-		InvasionEvents: {
-			Label: Invasion Events
-			Tooltip: ""
-		}
-
-		TimeEventsHeader: Time Events
-
-		TimeEvents: {
-			Label: Time Events
-			Tooltip: ""
-		}
-
-		WeatherEventsHeader: Weather Events
-
-		WeatherEvents: {
-			Label: Weather Events
-			Tooltip: ""
-		}
-
-		SpecialEventsHeader: Special Events
-
-		SpecialEvents: {
-			Label: Special Events
-			Tooltip: ""
-		}
-
-		DisplayName: Events Config
-
-		EnableBossPenalty: {
-			Label: Enable Boss Penalty
-			Tooltip: ""
-		}
-
-		EnableInvasionPenalty: {
-			Label: Enable Invasion Penalty
-			Tooltip: ""
-		}
-
-		EnableMoonPenalty: {
-			Label: Enable Moon Penalty
-			Tooltip: ""
-		}
-
-		EnableWeatherPenalty: {
-			Label: Enable Weather Penalty
-			Tooltip: ""
-		}
-
-		EnableTimePenalty: {
-			Label: Enable Time Penalty
-			Tooltip: ""
-		}
-
-		EnableSpecialPenalty: {
-			Label: Enable Special Penalty
-			Tooltip: ""
-		}
-
-		BossEventsPreHardmode: {
-			Label: Boss Events Pre Hardmode
-			Tooltip: ""
-		}
-
-		BossEventsHardmode: {
-			Label: Boss Events Hardmode
-			Tooltip: ""
-		}
-	}
-
-	EventMultiplier: {
-		Tooltip: ""
-
-		EventType: {
-			Label: Event Type
-			Tooltip: ""
-		}
-
-		Enabled: {
-			Label: Enabled
-			Tooltip: ""
-		}
-
-		Tier: {
-			Label: Tier
-			Tooltip: ""
-		}
-	}
-
-	GameEventType: {
-		Tooltip: ""
-
-		KingSlime: {
-			Label: King Slime
-			Tooltip: ""
-		}
-
-		EyeOfCthulhu: {
-			Label: Eye Of Cthulhu
-			Tooltip: ""
-		}
-
-		EaterOfWorlds: {
-			Label: Eater Of Worlds
-			Tooltip: ""
-		}
-
-		BrainOfCthulhu: {
-			Label: Brain Of Cthulhu
-			Tooltip: ""
-		}
-
-		QueenBee: {
-			Label: Queen Bee
-			Tooltip: ""
-		}
-
-		Skeletron: {
-			Label: Skeletron
-			Tooltip: ""
-		}
-
-		Deerclops: {
-			Label: Deerclops
-			Tooltip: ""
-		}
-
-		WallOfFlesh: {
-			Label: Wall Of Flesh
-			Tooltip: ""
-		}
-
-		QueenSlime: {
-			Label: Queen Slime
-			Tooltip: ""
-		}
-
-		TheTwins: {
-			Label: The Twins
-			Tooltip: ""
-		}
-
-		TheDestroyer: {
-			Label: The Destroyer
-			Tooltip: ""
-		}
-
-		SkeletronPrime: {
-			Label: Skeletron Prime
-			Tooltip: ""
-		}
-
-		Plantera: {
-			Label: Plantera
-			Tooltip: ""
-		}
-
-		Golem: {
-			Label: Golem
-			Tooltip: ""
-		}
-
-		DukeFishron: {
-			Label: Duke Fishron
-			Tooltip: ""
-		}
-
-		EmpressOfLight: {
-			Label: Empress Of Light
-			Tooltip: ""
-		}
-
-		LunaticCultist: {
-			Label: Lunatic Cultist
-			Tooltip: ""
-		}
-
-		MoonLord: {
-			Label: Moon Lord
-			Tooltip: ""
-		}
-
-		BloodMoon: {
-			Label: Blood Moon
-			Tooltip: ""
-		}
-
-		FullMoon: {
-			Label: Full Moon
-			Tooltip: ""
-		}
-
-		NewMoon: {
-			Label: New Moon
-			Tooltip: ""
-		}
-
-		GoblinArmy: {
-			Label: Goblin Army
-			Tooltip: ""
-		}
-
-		FrostLegion: {
-			Label: Frost Legion
-			Tooltip: ""
-		}
-
-		PirateInvasion: {
-			Label: Pirate Invasion
-			Tooltip: ""
-		}
-
-		SolarEclipse: {
-			Label: Solar Eclipse
-			Tooltip: ""
-		}
-
-		PumpkinMoon: {
-			Label: Pumpkin Moon
-			Tooltip: ""
-		}
-
-		FrostMoon: {
-			Label: Frost Moon
-			Tooltip: ""
-		}
-
-		MartianMadness: {
-			Label: Martian Madness
-			Tooltip: ""
-		}
-
-		LunarEvent: {
-			Label: Lunar Event
-			Tooltip: ""
-		}
-
-		Day: {
-			Label: Day
-			Tooltip: ""
-		}
-
-		Night: {
-			Label: Night
-			Tooltip: ""
-		}
-
-		Rain: {
-			Label: Rain
-			Tooltip: ""
-		}
-
-		Sandstorm: {
-			Label: Sandstorm
-			Tooltip: ""
-		}
-
-		Blizzard: {
-			Label: Blizzard
-			Tooltip: ""
-		}
-
-		PartyEvent: {
-			Label: Party Event
-			Tooltip: ""
-		}
-
-		LanternNight: {
-			Label: Lantern Night
-			Tooltip: ""
-		}
-	}
-
-	XPMultiplierTier: {
-		Tooltip: ""
-
-		None: {
-			Label: None
-			Tooltip: ""
-		}
-
-		Low: {
-			Label: Low
-			Tooltip: ""
-		}
-
-		Medium: {
-			Label: Medium
-			Tooltip: ""
-		}
-
-		High: {
-			Label: High
-			Tooltip: ""
-		}
-
-		VeryHigh: {
-			Label: Very High
-			Tooltip: ""
-		}
-
-		Extreme: {
-			Label: Extreme
-			Tooltip: ""
-		}
-	}
-
-	GameplayConfig: {
-		LevelCapsHeader: Weapon Max Level
-		WeaponStatsHeader: Damage
-		DamageTypesHeader: Increase Base Damage
-		ProjectileTogglesHeader: Projectile Size
-		ResourceTogglesHeader: Not Use Ammo Chance
-		AdditionalProjectileHeader: Additional Projectile Min Rad
-		DisplayName: Gameplay Config
-
-		AdditionalProjectileMinRad: {
-			Label: Additional Projectile Min Rad
-			Tooltip: ""
-		}
-
-		AdditionalProjectileMaxRad: {
-			Label: Additional Projectile Max Rad
-			Tooltip: ""
-		}
-
-		AdditionalProjectileMinRadMinion: {
-			Label: Additional Projectile Min Rad Minion
-			Tooltip: ""
-		}
-
-		AdditionalProjectileMaxRadMinion: {
-			Label: Additional Projectile Max Rad Minion
-			Tooltip: ""
-		}
-
-		ProjectilesToMaxRad: {
-			Label: Projectiles To Max Rad
-			Tooltip: ""
-		}
-	}
-
-	ProgressionConfig: {
-		GlobalMultipliersHeader: Global Exp Multiplier
-		CategoryMultipliersHeader: Weapon Exp Multiplier
-		WeaponXPSourcesHeader: Weapon Base Exp Per Hit
-		ArmorXPSourcesHeader: Armor Exp Per Damage Received
-		SpecialConditionsHeader: Allow Statue Exp
-		LevelCostCurveHeader: Start Price
-		KillStreakHeader: Enable Kill Streak System
-		DisplayName: Progression Config
 
 		GlobalExpMultiplier: {
-			Label: Global Exp Multiplier
-			Tooltip: ""
+			Label: Global EXP Multiplier
+			Tooltip: Multiplies all EXP gained.
 		}
 
-		GlobalExpMultiplierExtra: {
-			Label: Global Exp Multiplier Extra
-			Tooltip: ""
+		ExpOnHitFactor: {
+			Label: EXP on Hit
+			Tooltip: Scales the EXP gained from each hit.
 		}
 
-		WeaponExpMultiplier: {
-			Label: Weapon Exp Multiplier
-			Tooltip: ""
+		ExpOnKillBonus: {
+			Label: EXP on Kill
+			Tooltip: Scales the bonus EXP gained from a kill.
 		}
 
-		ArmorExpMultiplier: {
-			Label: Armor Exp Multiplier
-			Tooltip: ""
+		BaseExpPerLevel: {
+			Label: Base EXP per Level
+			Tooltip: Starting amount of EXP needed to level up.
 		}
 
-		WeaponBaseXPPerHit: {
-			Label: Weapon Base X P Per Hit
-			Tooltip: ""
+		ExpCurveExponent: {
+			Label: EXP Curve Exponent
+			Tooltip: How steeply the EXP requirement grows. Higher values make later levels slower.
 		}
 
-		WeaponBaseXPPerKill: {
-			Label: Weapon Base X P Per Kill
-			Tooltip: ""
+		CoopSharedExpPercent: {
+			Label: Co-op Shared EXP
+			Tooltip: Fraction of EXP shared with teammates in multiplayer. 0.5 means 50%.
 		}
 
-		WeaponXPPerDamageDealt: {
-			Label: Weapon X P Per Damage Dealt
-			Tooltip: ""
-		}
-
-		WeaponXPPerEnemyMaxHP: {
-			Label: Weapon X P Per Enemy Max H P
-			Tooltip: ""
-		}
-
-		ArmorXPPerDamageReceived: {
-			Label: Armor X P Per Damage Received
-			Tooltip: ""
-		}
-
-		ArmorXPIgnoreDefense: {
-			Label: Armor X P Ignore Defense
-			Tooltip: ""
-		}
-
-		ArmorXPPerDamageBlocked: {
-			Label: Armor X P Per Damage Blocked
-			Tooltip: ""
-		}
-
-		ArmorXPPerDodge: {
-			Label: Armor X P Per Dodge
-			Tooltip: ""
-		}
-
-		AllowStatueXP: {
-			Label: Allow Statue X P
-			Tooltip: ""
-		}
-
-		StartPrice: {
-			Label: Start Price
-			Tooltip: ""
-		}
-
-		AditionalPrice: {
-			Label: Aditional Price
-			Tooltip: ""
-		}
-
-		MultiPrice: {
-			Label: Multi Price
-			Tooltip: ""
-		}
-
-		EnableKillStreakSystem: {
-			Label: Enable Kill Streak System
-			Tooltip: ""
-		}
-
-		EnableStreakXPBonus: {
-			Label: Enable Streak X P Bonus
-			Tooltip: ""
-		}
-
-		StreakXPBonusPerKill: {
-			Label: Streak X P Bonus Per Kill
-			Tooltip: ""
-		}
-
-		StreakXPBonusMax: {
-			Label: Streak X P Bonus Max
-			Tooltip: ""
-		}
-	}
-
-	WorldConfig: {
-		LeveledEnemyHeader: Enable Leveled Enemies
-		WorldProgressionHeader: World Level Mode
-		LevelCapsHeader: Pre Hardmode Max Level
-		SpawnVarianceHeader: Level Variance
-		EnemyRewardsHeader: Leveled Enemy Exp Bonus Per Level
-		DisplayName: World Config
-
-		EnableLeveledEnemies: {
-			Label: Enable Leveled Enemies
-			Tooltip: ""
-		}
-
-		LeveledEnemySpawnChance: {
-			Label: Leveled Enemy Spawn Chance
-			Tooltip: ""
-		}
-
-		WorldLevelMode: {
-			Label: World Level Mode
-			Tooltip: ""
-		}
-
-		PreHardmodeMaxLevel: {
-			Label: Pre Hardmode Max Level
-			Tooltip: ""
-		}
-
-		HardmodeMaxLevel: {
-			Label: Hardmode Max Level
-			Tooltip: ""
-		}
-
-		PostMoonLordMaxLevel: {
-			Label: Post Moon Lord Max Level
-			Tooltip: ""
-		}
-
-		LevelVariance: {
-			Label: Level Variance
-			Tooltip: ""
-		}
-
-		LeveledEnemyXPBonusPerLevel: {
-			Label: Leveled Enemy X P Bonus Per Level
-			Tooltip: ""
-		}
-	}
-
-	WorldLevelMode: {
-		Tooltip: ""
-
-		BossProgression: {
-			Label: Boss Progression
-			Tooltip: ""
-		}
-
-		TimeProgression: {
-			Label: Time Progression
-			Tooltip: ""
-		}
-
-		Disabled: {
-			Label: Disabled
-			Tooltip: ""
-		}
-	}
-
-	WeaponLevelCapMode: {
-		Tooltip: ""
-
-		WorldLevel: {
-			Label: World Level
-			Tooltip: ""
-		}
-
-		Independent: {
-			Label: Independent
-			Tooltip: ""
-		}
-
-		Unlimited: {
-			Label: Unlimited
-			Tooltip: ""
-		}
-	}
-
-	IndividualItemOverride: {
-		Tooltip: ""
-		TargetHeader: 🎯 Target Item
-		StatsHeader: 📊 Custom Stat Configuration
-
-		TargetItem: {
-			Label: Target Item
-			Tooltip:
-				'''
-				Select the item that will use custom scaling settings.
-				This override will ignore global ScalingConfig settings.
-				'''
-		}
-
-		CustomDamage: {
-			Label: Custom Damage Scaling
-			Tooltip:
-				'''
-				Configure custom damage scaling for this item.
-				Supports both Fixed and Tiered modes independently.
-				'''
-		}
-
-		CustomCritChance: {
-			Label: Custom Critical Chance Scaling
-			Tooltip:
-				'''
-				Configure custom critical strike chance scaling for this item.
-				Supports both Fixed and Tiered modes independently.
-				'''
-		}
-
-		CustomUseTime: {
-			Label: Custom Use Time Scaling
-			Tooltip:
-				'''
-				Configure custom use time reduction for this item.
-				Lower use time = faster attacks.
-				'''
-		}
-
-		CustomUseAnimation: {
-			Label: Custom Animation Speed Scaling
-			Tooltip:
-				'''
-				Configure custom animation speed for this item.
-				Faster animations = smoother combat.
-				'''
-		}
-
-		CustomMeleeSize: {
-			Label: Custom Melee Size Scaling
-			Tooltip:
-				'''
-				Configure custom melee weapon size scaling.
-				Larger size = bigger hitbox and reach.
-				'''
-		}
-
-		CustomManaCostReduction: {
-			Label: Custom Mana Cost Reduction
-			Tooltip:
-				'''
-				Configure custom mana cost reduction for magic weapons.
-				Higher reduction = cheaper spells.
-				'''
-		}
-
-		CustomAmmoConsumptionReduction: {
-			Label: Custom Ammo Conservation
-			Tooltip:
-				'''
-				Configure custom ammo conservation for ranged weapons.
-				Higher chance = less ammo consumed.
-				'''
-		}
-
-		StatusIncreaseType: {
-			Label: Status Increase Type
-			Tooltip: Choose how this item's stats increase: Raw (fixed per level) or Percentage (based on original stats). Overrides the global setting.
-		}
-	}
-
-	StatusIncreaseType: {
-		Tooltip: ""
-
-		Raw: {
-			Label: Raw Status
-			Tooltip: Stats increase by fixed values per level (original system)
-		}
-
-		Percentage: {
-			Label: Equipment Status Percentage
-			Tooltip:
-				'''
-				Stats increase based on a percentage of the item's ORIGINAL stats.
-				Example: If a weapon has 50 base damage and PercentagePerLevel = 15,
-				each level adds +7.5 damage (15% of 50).
-				'''
-		}
-	}
-
-	ScalingConfig: {
-		ImmunityHeader: Local Immunity Mode
-		ArmorStatsHeader: Armor Defense
-		ProjectileStatsHeader: Weapon Projectile Size
-		WeaponStatsHeader: Weapon Damage
-		StatusIncreaseTypeHeader: Status Increase Type Header
-
-		StatusIncreaseType: {
-			Label: Status Increase Type
-			Tooltip: ""
-		}
-
-		DisplayName: Scaling Config
-
-		WeaponCapMode: {
-			Label: Weapon Cap Mode
-			Tooltip: ""
-		}
-
-		WeaponIndependentMaxLevel: {
-			Label: Weapon Independent Max Level
-			Tooltip: ""
+		WeaponMaxLevel: {
+			Label: Weapon Max Level
+			Tooltip: Highest level a weapon can reach.
 		}
 
 		ArmorMaxLevel: {
 			Label: Armor Max Level
-			Tooltip: ""
+			Tooltip: Highest level an armor piece can reach.
 		}
 
-		DamageIncrement: {
-			Label: Damage Increment
-			Tooltip: ""
+		AccessoryMaxLevel: {
+			Label: Accessory Max Level
+			Tooltip: Highest level an accessory can reach.
 		}
 
-		CritIncrement: {
-			Label: Crit Increment
-			Tooltip: ""
+		DamagePerLevelPercent: {
+			Label: Damage per Level (%)
+			Tooltip: Damage bonus granted by each weapon level, in percent.
 		}
 
-		UseTimeIncrement: {
-			Label: Use Time Increment
-			Tooltip: ""
+		CritPer10Levels: {
+			Label: Crit Chance per 10 Levels
+			Tooltip: Critical strike chance gained for every 10 weapon levels.
 		}
 
-		UseAnimationIncrement: {
-			Label: Use Animation Increment
-			Tooltip: ""
+		UseSpeedCapMultiplier: {
+			Label: Use Speed Cap
+			Tooltip: Lowest use time a leveled weapon can reach, as a fraction of its base. Lower values allow faster attacks.
 		}
 
-		IncreaseBaseDamage: {
-			Label: Increase Base Damage
-			Tooltip: ""
+		EnableArmorScaling: {
+			Label: Armor Scaling
+			Tooltip: Lets armor gain levels and bonuses.
 		}
 
-		IncreaseFlatDamage: {
-			Label: Increase Flat Damage
-			Tooltip: ""
+		EnableAccessoryScaling: {
+			Label: Accessory Scaling
+			Tooltip: Lets accessories gain levels and bonuses.
 		}
 
-		IncreaseMultDamage: {
-			Label: Increase Mult Damage
-			Tooltip: ""
+		EnableWorldProgression: {
+			Label: World Progression
+			Tooltip: Raises the world level as bosses and milestones are completed.
 		}
 
-		ProjectileSizeIncrement: {
-			Label: Projectile Size Increment
-			Tooltip: ""
+		EnableLeveledEnemies: {
+			Label: Leveled Enemies
+			Tooltip: Gives enemies levels that make them stronger.
 		}
 
-		ProjectileSpeedIncrement: {
-			Label: Projectile Speed Increment
-			Tooltip: ""
+		EnemyLevelScaleMultiplier: {
+			Label: Enemy Level Scaling
+			Tooltip: Multiplies how much each enemy level adds to enemy stats.
 		}
 
-		ProjectilePenetrationIncrement: {
-			Label: Projectile Penetration Increment
-			Tooltip: ""
+		EnemyBonusExpPerLevel: {
+			Label: Bonus EXP per Enemy Level
+			Tooltip: Extra EXP granted per enemy level. 0.05 means 5%.
 		}
 
-		ProjectileLifeTimeIncrement: {
-			Label: Projectile Life Time Increment
-			Tooltip: ""
+		BossLevelScaleClamp: {
+			Label: Boss Level Scaling Limit
+			Tooltip: Limits how much level scaling can strengthen bosses. Lower values are gentler.
 		}
 
-		AdditionalProjectileChanceIncrement: {
-			Label: Additional Projectile Chance Increment
-			Tooltip: ""
+		EnableEventMultipliers: {
+			Label: Event EXP Multipliers
+			Tooltip: Grants extra EXP during bosses, invasions and world events.
 		}
 
-		MeleeWeaponSizeIncrement: {
-			Label: Melee Weapon Size Increment
-			Tooltip: ""
+		MaxEventExpMultiplier: {
+			Label: Max Event EXP Multiplier
+			Tooltip: Cap on the combined EXP multiplier from events.
 		}
 
-		NotUseAmmoChanceIncrement: {
-			Label: Not Use Ammo Chance Increment
-			Tooltip: ""
+		EnableKillStreaks: {
+			Label: Kill Streaks
+			Tooltip: Rewards consecutive kills with extra EXP.
 		}
 
-		ManaCostReductionIncrement: {
-			Label: Mana Cost Reduction Increment
-			Tooltip: ""
+		KillStreakWindowSeconds: {
+			Label: Kill Streak Window (seconds)
+			Tooltip: Time allowed between kills before the streak resets.
 		}
 
-		WeaponDamage: {
-			Label: Weapon Damage
-			Tooltip: ""
+		EnableAntiFarm: {
+			Label: Anti-Farm
+			Tooltip: Reduces or blocks EXP from repetitive farming.
 		}
 
-		WeaponCritChance: {
-			Label: Weapon Crit Chance
-			Tooltip: ""
+		BlockStatueExp: {
+			Label: Block Statue EXP
+			Tooltip: Enemies spawned by statues grant no EXP.
 		}
 
-		WeaponUseTime: {
-			Label: Weapon Use Time
-			Tooltip: ""
+		ItemBlacklist: {
+			Label: Item Blacklist
+			Tooltip: Items excluded from progression. Use ModName/InternalName, or Vanilla/InternalName. Case-sensitive.
 		}
 
-		WeaponUseAnimation: {
-			Label: Weapon Use Animation
-			Tooltip: ""
+		NpcBlacklist: {
+			Label: NPC Blacklist
+			Tooltip: NPCs excluded from progression. Use ModName/InternalName, or Vanilla/InternalName. Case-sensitive.
 		}
 
-		WeaponMeleeSize: {
-			Label: Weapon Melee Size
-			Tooltip: ""
+		ModBlacklist: {
+			Label: Mod Blacklist
+			Tooltip: Mods whose content is excluded from progression. Use the mod's internal name. Case-sensitive.
 		}
 
-		WeaponManaCostReduction: {
-			Label: Weapon Mana Cost Reduction
-			Tooltip: ""
+		DebugMode: {
+			Label: Debug Mode
+			Tooltip: Unlocks /prog commands that change settings.
 		}
 
-		WeaponAmmoConsumptionReduction: {
-			Label: Weapon Ammo Consumption Reduction
-			Tooltip: ""
-		}
-
-		WeaponProjectileSize: {
-			Label: Weapon Projectile Size
-			Tooltip: ""
-		}
-
-		WeaponProjectileSpeed: {
-			Label: Weapon Projectile Speed
-			Tooltip: ""
-		}
-
-		WeaponProjectileLifeTime: {
-			Label: Weapon Projectile Life Time
-			Tooltip: ""
-		}
-
-		WeaponProjectilePenetration: {
-			Label: Weapon Projectile Penetration
-			Tooltip: ""
-		}
-
-		WeaponAdditionalProjectileChance: {
-			Label: Weapon Additional Projectile Chance
-			Tooltip: ""
-		}
-
-		ArmorDefense: {
-			Label: Armor Defense
-			Tooltip: ""
-		}
-
-		LocalImmunityMode: {
-			Label: Local Immunity Mode
-			Tooltip: ""
-		}
-
-		ProjectileLocalFramesOverride: {
-			Label: Projectile Local Frames Override
-			Tooltip: ""
-		}
-
-		ItemOverrides: {
-			Label: Item Overrides
-			Tooltip: ""
+		VerboseLogging: {
+			Label: Verbose Logging
+			Tooltip: Writes extra diagnostic details to the log.
 		}
 	}
 
-	WeaponUseTime: {
-		Label: Weapon Use Time Reduction
-		Tooltip:
-			'''
-			Configure how much use time decreases per level.
-			Lower use time = faster attacks = higher DPS.
-			'''
-	}
+	DifficultyPreset: {
+		Tooltip: Balance profile used by Progression.
 
-	WeaponUseAnimation: {
-		Label: Weapon Animation Speed
-		Tooltip:
-			'''
-			Configure how much animation time decreases per level.
-			Makes attacks smoother and more responsive.
-			'''
-	}
+		Balanced: {
+			Label: Balanced
+			Tooltip: Standard EXP pace and enemy scaling.
+		}
 
-	WeaponMeleeSize: {
-		Label: Melee Weapon Size Scaling
-		Tooltip:
-			'''
-			Configure how much melee weapons grow per level.
-			Affects swing size, reach, and hitbox coverage.
-			'''
-	}
+		Casual: {
+			Label: Casual
+			Tooltip: Faster EXP gain and gentler enemy scaling.
+		}
 
-	WeaponManaCostReduction: {
-		Label: Mana Cost Reduction Scaling
-		Tooltip:
-			'''
-			Configure mana cost reduction per level for magic weapons.
-			Higher levels = cheaper spells = more sustained magic damage.
-			'''
-	}
+		Hardcore: {
+			Label: Hardcore
+			Tooltip: Slower EXP gain and tougher enemy scaling.
+		}
 
-	WeaponAmmoConsumptionReduction: {
-		Label: Ammo Conservation Scaling
-		Tooltip:
-			'''
-			Configure ammo conservation chance per level for ranged weapons.
-			Higher levels = less ammo consumed = lower upkeep costs.
-			'''
-	}
-
-	// ===== PROJECTILE SCALING CONFIGURATION =====
-	
-	WeaponProjectileSize: {
-		Label: Projectile Size Scaling
-		Tooltip:
-			'''
-			Configure how much projectiles grow per weapon level.
-			Larger projectiles = easier to hit = more consistent DPS.
-			'''
-	}
-
-	WeaponProjectileSpeed: {
-		Label: Projectile Speed Scaling
-		Tooltip:
-			'''
-			Configure projectile velocity increase per weapon level.
-			Faster projectiles = better tracking = higher hit accuracy.
-			'''
-	}
-
-	WeaponProjectileLifeTime: {
-		Label: Projectile Lifetime Scaling
-		Tooltip:
-			'''
-			Configure how much longer projectiles last per weapon level.
-			Longer lifetime = greater range = better for long-distance combat.
-			'''
-	}
-
-	WeaponProjectilePenetration: {
-		Label: Projectile Penetration Scaling
-		Tooltip:
-			'''
-			Configure how many additional enemies projectiles can pierce per level.
-			Higher penetration = better for crowd control and mob clearing.
-			'''
-	}
-
-	WeaponAdditionalProjectileChance: {
-		Label: Additional Projectile Chance
-		Tooltip:
-			'''
-			Configure chance to spawn extra projectiles per weapon level.
-			Multiple projectiles = massive DPS increase for all weapon types.
-			'''
-	}
-
-	// ===== ARMOR SCALING CONFIGURATION =====
-	
-	ArmorDefense: {
-		Label: Armor Defense Scaling
-		Tooltip:
-			'''
-			Configure how much defense armor gains per level.
-			Higher defense = reduced damage taken = better survivability.
-			'''
-	}
-
-	// ===== IMMUNITY SETTINGS =====
-	
-	LocalImmunityMode: {
-		Label: Local Immunity Mode
-		Tooltip:
-			'''
-			Controlsocal immunity frames work for projectiles:
-			• Disabled: Use vanilla immunity system
-			• UseLocal: Each projectile has separate immunity
-			• NoEffect: Projectiles share immunity but don't trigger it
-			• HitOnce: Projectile can only hit once per enemy
-			• Cooldown variants: Set specific immunity frame durations
-			'''
-	}
-
-	ProjectileLocalFramesOverride: {
-		Label: Projectile Immunity Frame Overrides
-		Tooltip:
-			'''
-			Override immunity frames for specific projectile types.
-			Allows fine-tuning of how often each projectile can hit.
-			Useful for balancing rapid-fire vs. slow weapons.
-			'''
-	}
-
-	// ===== INDIVIDUAL ITEM OVERRIDES =====
-	
-	ItemOverrides: {
-		Label: Individual Item Overrides
-		Tooltip:
-			'''
-			Configure custom scaling for specific items.
-			Each override completely replaces global settings for that item.
-			Useful for balancing specific weapons or creating unique progression paths.
-
-			Example: Make Terra Blade scale differently from other weapons.
-			'''
-	}
-
-	ItemStat: {
-		TieredSettingsHeader: Scaling Tiers
-		LegacySettingsHeader: Per Level
-		GlobalSettingsHeader: Max
-		FixedSettingsHeader: Per Level
-	}
-}
-
-Config: {
-	AdvancedConfig: {
-		BlacklistsHeader: Global Item Blacklist Header
-		IndividualLimitsHeader: Individual Max Level Header
-		PerformanceHeader: Enable Multiplayer Sync Header
-		DebugHeader: Debug Mode Header
+		Custom: {
+			Label: Custom
+			Tooltip: Your own settings.
+		}
 	}
 
 	ClientConfig: {
-		TooltipDisplayHeader: Show Item Level Header
-		OutlineHeader: Enable Outline Header
-		OutlineColorsHeader: Outline Color_ Level1_25 Header
-		TooltipCustomHeader: Show Tooltip Separator Header
-		NotificationsHeader: Show Level Up Notification Header
-		PerformanceHeader: Enable Particle Effects Header
-		AuraEffectsHeader: Enable Aura Effects Header
-		AdvancedHeader: Show Debug Info Header
-	}
+		DisplayName: Client Settings
 
-	EventsConfig: {
-		AntiFarmHeader: Enable Boss Penalty Header
-		BossPreHardmodeHeader: Boss Events Pre Hardmode Header
-		BossHardmodeHeader: Boss Events Hardmode Header
-		MoonEventsHeader: Moon Events Header
-		InvasionEventsHeader: Invasion Events Header
-		TimeEventsHeader: Time Events Header
-		WeatherEventsHeader: Weather Events Header
-		SpecialEventsHeader: Special Events Header
-	}
+		Headers: {
+			TooltipsHud: Tooltips and HUD
+			VisualJuice: Visual and Sound Effects
+			TerrariaOverhaul: Terraria Overhaul
+			Performance: Performance
+		}
 
-	GameplayConfig: {
-		AdditionalProjectileHeader: Additional Projectile Min Rad Header
-		LevelCapsHeader: Weapon Cap Mode Header
-		WeaponStatsHeader: Damage Increment Header
-		DamageTypesHeader: Increase Base Damage Header
-		ProjectileTogglesHeader: Projectile Size Increment Header
-		ResourceTogglesHeader: Not Use Ammo Chance Increment Header
-	}
+		ShowItemLevel: {
+			Label: Show Item Level
+			Tooltip: Shows the level in item tooltips.
+		}
 
-	ProgressionConfig: {
-		GlobalMultipliersHeader: Global Exp Multiplier Header
-		CategoryMultipliersHeader: Weapon Exp Multiplier Header
-		WeaponXPSourcesHeader: Weapon Base X P Per Hit Header
-		ArmorXPSourcesHeader: Armor X P Per Damage Received Header
-		SpecialConditionsHeader: Allow Statue X P Header
-		LevelCostCurveHeader: Start Price Header
-		KillStreakHeader: Enable Kill Streak System Header
-	}
+		ShowItemExp: {
+			Label: Show Item EXP
+			Tooltip: Shows EXP progress in item tooltips.
+		}
 
-	ScalingConfig: {
-		StatusIncreaseTypeHeader: Status Increase Type Header
-		WeaponStatsHeader: Weapon Damage Header
-		ProjectileStatsHeader: Weapon Projectile Size Header
-		ArmorStatsHeader: Armor Defense Header
-		ImmunityHeader: Local Immunity Mode Header
-		IndividualOverridesHeader: Item Overrides Header
-	}
+		ShowDetailedStats: {
+			Label: Show Detailed Stats
+			Tooltip: Shows a breakdown of level bonuses in item tooltips.
+		}
 
-	ItemStat: {
-		GlobalSettingsHeader: Max Header
-		FixedSettingsHeader: Per Level Header
-		TieredSettingsHeader: Scaling Tiers Header
-	}
+		ShowKillStreakHud: {
+			Label: Show Kill Streak HUD
+			Tooltip: Shows the current kill streak on screen.
+		}
 
-	IndividualItemOverride: {
-		TargetHeader: Target Item Header
-		StatsHeader: Custom Damage Header
-	}
+		ShowWorldLevelNotifications: {
+			Label: World Level Notifications
+			Tooltip: Notifies you when the world level changes.
+		}
 
-	WorldConfig: {
-		LeveledEnemyHeader: Enable Leveled Enemies Header
-		WorldProgressionHeader: World Level Mode Header
-		LevelCapsHeader: Pre Hardmode Max Level Header
-		SpawnVarianceHeader: Level Variance Header
-		EnemyRewardsHeader: Leveled Enemy X P Bonus Per Level Header
+		EnableAuras: {
+			Label: Equipment Auras
+			Tooltip: Draws auras for leveled equipment.
+		}
+
+		EnableProjectileTrails: {
+			Label: Projectile Trails
+			Tooltip: Draws trails on projectiles from leveled equipment.
+		}
+
+		EnableInventoryGlow: {
+			Label: Inventory Glow
+			Tooltip: Highlights leveled items in the inventory.
+		}
+
+		EnableMilestoneAnimations: {
+			Label: Level-Up Animations
+			Tooltip: Plays animations on level-ups and milestones.
+		}
+
+		EnableExpSfx: {
+			Label: EXP Sounds
+			Tooltip: Plays sounds for EXP gains and level-ups.
+		}
+
+		ParticleDensity: {
+			Label: Particle Density
+			Tooltip: Scales the number of particles. 0 turns them off.
+		}
+
+		ScreenShakeIntensity: {
+			Label: Screen Shake Intensity
+			Tooltip: Strength of screen shake. 0 turns it off.
+		}
+
+		EnableOverhaulCoexistence: {
+			Label: Terraria Overhaul Coexistence
+			Tooltip: Adjusts effects when Terraria Overhaul is loaded. Has no effect without it.
+		}
+
+		ReduceShakeWithOverhaul: {
+			Label: Reduce Shake with Overhaul
+			Tooltip: Softens screen shake when Terraria Overhaul is loaded.
+		}
+
+		ReduceSfxWithOverhaul: {
+			Label: Reduce Sounds with Overhaul
+			Tooltip: Softens overlapping sounds when Terraria Overhaul is loaded.
+		}
+
+		MaxActiveParticles: {
+			Label: Max Active Particles
+			Tooltip: Upper limit of particles on screen at once.
+		}
+
+		LowPerfMode: {
+			Label: Low Performance Mode
+			Tooltip: Turns off heavy trails and auras.
+		}
 	}
 }
 
-WorldConfig: {
-	DisplayName: World Configuration
-
-	EnableLeveledEnemies: {
-		Label: Enable Leveled Enemies
-		Tooltip: Activates the leveled enemy system. Enemies can spawn with levels based on world progression. Requires mod reload. Default: true
-	}
-
-	LeveledEnemySpawnChance: {
-		Label: Leveled Enemy Spawn Chance (in %)
-		Tooltip: Percentage chance for enemies to spawn with a level. Range: 1-100%. Default: 15%
-	}
-
-	WorldLevelMode: {
-		Tooltip: ""
-
-		BossProgression: {
-			Label: Boss Progression
-			Tooltip: ""
-		}
-
-		TimeProgression: {
-			Label: Time Progression
-			Tooltip: ""
-		}
-
-		Disabled: {
-			Label: Disabled
-			Tooltip: ""
-		}
-	}
-
-	PreHardmodeMaxLevel: {
-		Label: Pre-Hardmode Max Level
-		Tooltip: Maximum world level during Pre-Hardmode phase. Enemies won't exceed this level. Default: 50
-	}
-
-	HardmodeMaxLevel: {
-		Label: Hardmode Max Level
-		Tooltip: Maximum world level during Hardmode phase (added to Pre-Hardmode cap). Cannot be lower than Pre-Hardmode cap. Default: 100
-	}
-
-	PostMoonLordMaxLevel: {
-		Label: Post-Moon Lord Max Level
-		Tooltip: Maximum world level after Moon Lord (added to previous caps). Post-Moon Lord bosses are those with life > Moon Lord. Default: 150
-	}
-
-	LevelVariance: {
-		Label: Level Variance
-		Tooltip: Random variation in enemy levels. Enemies spawn at WorldLevel ± Variance. Range: 0-10. Default: 2
-	}
-
-	LeveledEnemyXPBonusPerLevel: {
-		Label: Leveled Enemy Exp Bonus Per Level (in %)
-		Tooltip: Exp bonus percentage per enemy level. Formula: (1 + Level × This %) total Exp. Range: 1-10%. Default: 5% (level 10 enemy = +50% Exp)
-	}
-
-	Config: {
-		AdvancedConfig: {
-			BlacklistsHeader: Global Item Blacklist
-			IndividualLimitsHeader: Individual Max Level
-			PerformanceHeader: Enable Multiplayer Sync
-			DebugHeader: Debug Mode
-		}
-
-		ClientConfig: {
-			TooltipDisplayHeader: Show Item Level
-			OutlineHeader: Enable Outline
-			OutlineColorsHeader: Outline Color_ Level1_25
-			TooltipCustomHeader: Show Tooltip Separator
-			NotificationsHeader: Show Level Up Notification
-			PerformanceHeader: Enable Particle Effects
-			AuraEffectsHeader: Enable Aura Effects
-			AdvancedHeader: Show Debug Info
-		}
-
-		CombatConfig: {
-			WeaponStatsHeader: Weapon Damage
-			ProjectileStatsHeader: Weapon Projectile Size
-			ArmorStatsHeader: Armor Defense
-			ImmunityHeader: Local Immunity Mode
-		}
-
-		EventsConfig: {
-			AntiFarmHeader: Enable Boss Penalty
-			BossPreHardmodeHeader: Boss Events Pre Hardmode
-			BossHardmodeHeader: Boss Events Hardmode
-			MoonEventsHeader: Moon Events
-			InvasionEventsHeader: Invasion Events
-			TimeEventsHeader: Time Events
-			WeatherEventsHeader: Weather Events
-			SpecialEventsHeader: Special Events
-		}
-
-		GameplayConfig: {
-			LevelCapsHeader: Weapon Max Level
-			WeaponStatsHeader: Damage
-			DamageTypesHeader: Increase Base Damage
-			ProjectileTogglesHeader: Projectile Size
-			ResourceTogglesHeader: Not Use Ammo Chance
-			AdditionalProjectileHeader: Additional Projectile Min Rad
-		}
-
-		ProgressionConfig: {
-			GlobalMultipliersHeader: Global Multipliers
-			CategoryMultipliersHeader: Category Multipliers
-			WeaponXPSourcesHeader: Weapon Exp Sources
-			ArmorXPSourcesHeader: Armor Exp Sources
-			SpecialConditionsHeader: Special Conditions
-			LevelCostCurveHeader: Level Cost Curve
-			KillStreakHeader: Kill Streak System
-		}
-
-		WorldConfig: {
-			LeveledEnemyHeader: Leveled Enemies
-			WorldProgressionHeader: World Progression
-			LevelCapsHeader: Level Caps by Phase
-			SpawnVarianceHeader: Spawn Variance
-			EnemyRewardsHeader: Enemy Rewards
-		}
+Commands: {
+	Prog: {
+		Usage: /prog <help|status|preset> [args]
+		Description: Progression commands: help, status and preset
+		Prefix: "[Progression]"
+		HelpHeader: Available commands (in the server console, type them without the slash)
+		HelpEntryHelp: /prog help - Show this help
+		HelpEntryStatus: /prog status - Show version, preset, mode and Terraria Overhaul detection
+		HelpEntryPreset: /prog preset <casual|balanced|hardcore> - Apply a server preset (requires Debug Mode; host or console only)
+		StatusLine: Version: {0} | Preset: {1} | Mode: {2} | Terraria Overhaul: {3}
+		Detected: detected (v{0})
+		NotDetected: not detected
+		ModeSingleplayer: Singleplayer
+		ModeServer: Dedicated Server / Host
+		PresetUsage: Usage: /prog preset <casual|balanced|hardcore>
+		PresetApplied: Preset applied: {0}.
+		ErrorUnknownSubcommand: Unknown subcommand '{0}'. Use /prog help.
+		ErrorDebugRequired: This command requires Debug Mode to be enabled in Server Settings.
+		ErrorHostRequired: Only the server host or the console can run this command.
 	}
 }
