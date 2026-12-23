@@ -1,3 +1,8 @@
 displayName = Progression
 author = ggxrc
-version = 0.1.2
+version = 0.2.0
+hideCode = false
+hideResources = false
+includeSource = false
+sortAfter = TerrariaOverhaul
+buildIgnore = *.csproj.*, *.user, .planning/*, .github/*, docs/*, scripts/*, README.md, GEMINI.md, ENVIRONMENT.md, description_workshop.txt
